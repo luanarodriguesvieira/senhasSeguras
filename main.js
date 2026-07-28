@@ -24,7 +24,15 @@ numeroSenha.textContent = tamanhoSenha;
 
     const campoSenha = document.querySelector('#campo-senha');
 
+    for(i=0, i < checbox.length;i++){
+    checbox[i].onclick = geraSenha;
+    }
+
     const letrasMaiusculas = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+     const letrasminuscula = 'abcdefghijklmnopqrstuvwxyz';
+     const numeros = '0123456789';
+     const simbolos = '!@#$%*';
+    
     geraSenha();
     campoSenha. value = letrasMaiusculas;
 
